@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     DEBUG: bool = True
     PORT: int = 8000
     FRONTEND_URL: str = "http://localhost:5173"
-    SECRET_KEY: str = "c0ll3ge_pr1nt_st4t10n_s3cur1ty_k3y_s3cr3t_2026_x99"
+    SECRET_KEY: <set-in-environment> = "c0ll3ge_pr1nt_st4t10n_s3cur1ty_k3y_s3cr3t_2026_x99"
 
     # Database
     DATABASE_URL: str = "postgresql+asyncpg://postgres:postgrespassword@localhost:5432/print_station"
@@ -20,7 +20,7 @@ class Settings(BaseSettings):
 
     # Admin Login Source (argon2 hashed on startup)
     ADMIN_EMAIL: str = "admin@printstation.local"
-    ADMIN_PASSWORD: str = "AdminSecurePassword2026!"
+    ADMIN_PASSWORD: <set-in-environment> = "AdminSecurePassword2026!"
 
     # Manual UPI Payment Details
     UPI_ID: str = "printstation@okaxis"
